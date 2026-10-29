@@ -1,6 +1,6 @@
-# SentinelLog — Security Log Analyzer & Incident Triage Dashboard
+# The Log Analyzer — Security Log Analyzer & Incident Triage Dashboard
 
-SentinelLog is a local Flask application for defensive analysis of synthetic authentication data or one explicitly selected local log file. It is intended for portfolio demonstrations, SOC learning, and authorised internal labs. Findings are automated indicators and require human analyst validation.
+The Log Analyzer is a local Flask application for defensive analysis of synthetic authentication data or one explicitly selected local log file. It is intended for portfolio demonstrations, SOC learning, and authorised internal labs. Findings are automated indicators and require human analyst validation.
 
 ## Defensive scope
 
@@ -98,7 +98,7 @@ Findings are listed with severity and status filters and include event row refer
 
 ## Security and privacy
 
-SentinelLog uses local SQLite, ORM queries, escaped Jinja templates, CSRF protection, server-side role checks, Werkzeug password hashes, HttpOnly/SameSite cookies, security response headers, and generic errors. Login errors use the same generic text. The local login throttle is conservative and session-scoped. Audit events contain safe labels/counts, not raw lines, passwords, tokens, cookies, or uploaded bytes. Raw uploads are not retained after parsing. No systems are scanned and no files are transmitted. No outbound network clients, DNS, reputation lookups, telemetry, or background workers are included.
+The Log Analyzer uses local SQLite, ORM queries, escaped Jinja templates, CSRF protection, server-side role checks, Werkzeug password hashes, HttpOnly/SameSite cookies, security response headers, and generic errors. Login errors use the same generic text. The local login throttle is conservative and session-scoped. Audit events contain safe labels/counts, not raw lines, passwords, tokens, cookies, or uploaded bytes. Raw uploads are not retained after parsing. No systems are scanned and no files are transmitted. No outbound network clients, DNS, reputation lookups, telemetry, or background workers are included.
 
 ## Interview talking points
 
