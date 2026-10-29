@@ -1,0 +1,14 @@
+.env*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+instance/*.db
+instance/*.sqlite
+instance/*.sqlite3
+instance/*.sqlite-journal
+uploads/
+node_modules/
+.vscode/

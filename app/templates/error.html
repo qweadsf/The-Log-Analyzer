@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block title %}{{ title }} · SentinelLog{% endblock %}{% block content %}<section class="card error"><div class="eyebrow">REQUEST NOT COMPLETED</div><h1>{{ title }}</h1><p>{{ message }}</p><a class="button" href="{{ url_for('main.dashboard') if current_user.is_authenticated else url_for('auth.login') }}">Return</a></section>{% endblock %}
